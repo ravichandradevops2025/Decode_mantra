@@ -1,0 +1,142 @@
+================================================================================
+                    DECODE PLATFORM - GETTING STARTED
+================================================================================
+
+Welcome to Decode! This file will help you get started quickly.
+
+================================================================================
+WHAT YOU NEED TO DO FIRST
+================================================================================
+
+1. INSTALL NODE.JS
+   - Go to: https://nodejs.org/
+   - Download the LTS version for Windows
+   - Run the installer
+   - Restart your computer
+
+2. INSTALL DEPENDENCIES
+   - Open Command Prompt in this folder
+   - Run: npm install
+   - Wait for installation to complete
+
+3. SET UP SUPABASE
+   - Go to: https://supabase.com
+   - Create a free account
+   - Create a new project
+   - Get your credentials from Settings > API
+
+4. CONFIGURE ENVIRONMENT
+   - Copy .env.example to .env
+   - Add your Supabase URL and key to .env
+
+5. SET UP DATABASE
+   - Open SQL Editor in Supabase
+   - Copy and run supabase-schema.sql
+   - (Optional) Run sample-data.sql for demo data
+
+6. START THE APP
+   - Run: npm run dev
+   - Open: http://localhost:5173
+
+================================================================================
+WHAT'S INCLUDED (PHASE 1 - MVP)
+================================================================================
+
+✅ User Authentication (Signup/Login)
+✅ User Profiles with Stats
+✅ Course Catalog & Enrollment
+✅ Points & Rewards System
+✅ Global Leaderboard
+✅ Dashboard with Progress Tracking
+✅ Modern, Responsive UI
+
+================================================================================
+DOCUMENTATION FILES
+================================================================================
+
+README.md                  - Complete project documentation
+QUICKSTART.md             - 5-minute quick start guide
+SETUP_GUIDE.md            - Detailed setup instructions
+PROJECT_OVERVIEW.md       - Technical overview and architecture
+INSTALLATION_CHECKLIST.md - Step-by-step checklist
+
+================================================================================
+IMPORTANT COMMANDS
+================================================================================
+
+npm install               - Install all dependencies
+npm run dev              - Start development server
+npm run build            - Build for production
+npm run lint             - Check code quality
+
+================================================================================
+PROJECT STRUCTURE
+================================================================================
+
+src/
+├── components/          - Reusable UI components
+├── pages/              - Page components
+├── lib/                - Utilities and helpers
+├── store/              - State management
+└── types/              - TypeScript definitions
+
+supabase-schema.sql     - Database schema
+sample-data.sql         - Sample data for testing
+
+================================================================================
+TECH STACK
+================================================================================
+
+Frontend:  React 18 + TypeScript + Vite
+Styling:   Tailwind CSS + Shadcn/ui
+Backend:   Supabase (PostgreSQL + Auth)
+State:     Zustand
+Routing:   React Router v6
+
+================================================================================
+NEED HELP?
+================================================================================
+
+1. Check SETUP_GUIDE.md for detailed instructions
+2. Review troubleshooting section in SETUP_GUIDE.md
+3. Check browser console for errors (F12)
+4. Verify Supabase credentials in .env file
+5. Make sure database schema was applied
+
+================================================================================
+NEXT STEPS AFTER SETUP
+================================================================================
+
+1. Create your first account
+2. Browse the course catalog
+3. Enroll in a course
+4. Check the leaderboard
+5. Visit the rewards store
+6. Customize the platform for your needs
+
+================================================================================
+DEPLOYMENT
+================================================================================
+
+When ready to deploy:
+1. Run: npm run build
+2. Deploy to Vercel, Netlify, or Cloudflare Pages
+3. Add environment variables to your hosting platform
+4. Your app will be live!
+
+================================================================================
+SUPPORT
+================================================================================
+
+Documentation: See README.md and other .md files
+Supabase Docs: https://supabase.com/docs
+React Docs:    https://react.dev
+Tailwind Docs: https://tailwindcss.com/docs
+
+================================================================================
+
+Built with ❤️ for learners everywhere
+
+Learn. Build. Earn Rewards. Get Referred.
+
+================================================================================
